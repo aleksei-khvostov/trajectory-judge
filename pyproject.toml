@@ -24,6 +24,8 @@ dependencies = [
 ]
 
 [project.urls]
+Homepage = "https://mohammadi.cv/trajectory-judge/"
+Paper = "https://arxiv.org/abs/2609.00038"
 Repository = "https://github.com/mohammadi-hadi/trajectory-judge"
 Issues = "https://github.com/mohammadi-hadi/trajectory-judge/issues"
 DOI = "https://doi.org/10.5281/zenodo.21797926"
