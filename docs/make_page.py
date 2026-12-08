@@ -501,6 +501,7 @@ def page(m: dict[str, str], c: dict[str, int], has_poster: bool) -> str:
   <div class="tiles">
     <div class="tile"><b>{c["hidden_caught"]}/{c["hidden_n"]}</b><span>hidden mistakes caught</span></div>
     <div class="tile"><b>{c["step_clean_flags"]}/{m["tjNClean"]}</b><span>false alarms on correct runs</span></div>
+    <div class="tile"><b>{m["tjStepQDetected"]}/{m["tjNFaulty"]}</b><span>of all planted mistakes caught</span></div>
   </div>
   <p>Both judges are the same AI model (Qwen2.5, 14B). Only what it reads and what we ask it
   differ.</p>
