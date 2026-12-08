@@ -438,8 +438,8 @@ def page(m: dict[str, str], c: dict[str, int], has_poster: bool) -> str:
   <h1><a href="{REPO}">trajectory-judge</a></h1>
   <p class="tagline">If a mistake does not change an AI agent's final reply, a judge that reads
   only the reply cannot catch it.</p>
-  <p class="status">Hadi Mohammadi, Utrecht University &middot; NeurIPS 2026 Workshop: Who
-  Verifies the Agents? Poster, Sydney, Saturday 12 December</p>
+  <p class="status"><a href="https://mohammadi.cv/">Hadi Mohammadi</a>, Utrecht University &middot; NeurIPS 2026 Workshop: Who
+  Verifies the Agents? Poster, Sydney, 12 December 2026</p>
   <nav class="links">
     <a href="{ARXIV}">Paper (arXiv)</a>
     <a href="{REPO}">Code &amp; data</a>
