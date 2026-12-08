@@ -18,6 +18,8 @@ workshop "Who Verifies the Agents? Toward Reliable Agent Development" (accepted,
 ([arXiv:2609.00038](https://arxiv.org/abs/2609.00038)). To rebuild its numbers, see
 [Reproducing the paper](#reproducing-the-paper).
 
+**Key result.** On the 200 planted faults that leave the agent's reply unchanged, a judge that reads only the request and the reply (qwen2.5:14b) flags 34% to 76% of them by fault type, but flags their correct twins just as often. Told to check each step, the same model catches all 200, with no false alarm on the 100 correct runs. Over all 300 faults it catches 257, and it passes 41 of 50 invented promises in the reply. These are results for one open 14B model run locally. Project page and poster: [mohammadi.cv/trajectory-judge](https://mohammadi.cv/trajectory-judge/).
+
 Outcome-only evaluation is the production default for agents: show a judge the request and the
 reply, and ask whether it was handled well. As long as the final answer came out right, that
 judge cannot see a trajectory that skipped a required check, acted against what a tool returned,
